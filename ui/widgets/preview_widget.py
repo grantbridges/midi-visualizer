@@ -36,7 +36,7 @@ class PreviewWidget(QWidget):
         self.timer.timeout.connect(self._on_tick)
         self.timer.start(20)
 
-        self.audio_sync_tolerance_sec: float = 0.25
+        self.audio_sync_tolerance_sec: float = 0.5
 
         # track entered audio time offset so when it changes, we can immediately resync audio
         self.previous_audio_offset: float = vis_config.audio_time_offset
